@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\AdminP\\Desktop\\\u041F\u041A\u0420\\prk_3.2.rek\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A5055E3E-93FC-63B3-82ED-780447DC7461}|UnitTest3.2.rek\\UnitTest3.2.rek.vcxproj|C:\\Users\\AdminP\\Desktop\\\u041F\u041A\u0420\\prk_3.2.rek\\UnitTest3.2.rek\\UnitTest3.2.rek.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A5055E3E-93FC-63B3-82ED-780447DC7461}|UnitTest3.2.rek\\UnitTest3.2.rek.vcxproj|solutionrelative:UnitTest3.2.rek\\UnitTest3.2.rek.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E17B4C3C-2666-4F7C-91A3-ADFBE0E1EB39}|prk_3.2.rek\\prk_3.2.rek.vcxproj|C:\\Users\\AdminP\\Desktop\\\u041F\u041A\u0420\\prk_3.2.rek\\prk_3.2.rek\\pkr.3.2.rek.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E17B4C3C-2666-4F7C-91A3-ADFBE0E1EB39}|prk_3.2.rek\\prk_3.2.rek.vcxproj|solutionrelative:prk_3.2.rek\\pkr.3.2.rek.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest3.2.rek.cpp",
+              "DocumentMoniker": "C:\\Users\\AdminP\\Desktop\\\u041F\u041A\u0420\\prk_3.2.rek\\UnitTest3.2.rek\\UnitTest3.2.rek.cpp",
+              "RelativeDocumentMoniker": "UnitTest3.2.rek\\UnitTest3.2.rek.cpp",
+              "ToolTip": "C:\\Users\\AdminP\\Desktop\\\u041F\u041A\u0420\\prk_3.2.rek\\UnitTest3.2.rek\\UnitTest3.2.rek.cpp",
+              "RelativeToolTip": "UnitTest3.2.rek\\UnitTest3.2.rek.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-11T19:34:08.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "pkr.3.2.rek.cpp",
+              "DocumentMoniker": "C:\\Users\\AdminP\\Desktop\\\u041F\u041A\u0420\\prk_3.2.rek\\prk_3.2.rek\\pkr.3.2.rek.cpp",
+              "RelativeDocumentMoniker": "prk_3.2.rek\\pkr.3.2.rek.cpp",
+              "ToolTip": "C:\\Users\\AdminP\\Desktop\\\u041F\u041A\u0420\\prk_3.2.rek\\prk_3.2.rek\\pkr.3.2.rek.cpp",
+              "RelativeToolTip": "prk_3.2.rek\\pkr.3.2.rek.cpp",
+              "ViewState": "AgIAACcAAAAAAAAAAAAmwDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-11T18:38:26.286Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
